@@ -1,0 +1,57 @@
+# ---------- Gradle ----------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# ---------- Android Studio / IntelliJ ----------
+.idea/
+*.iml
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# ---------- Android ----------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+output.json
+proguard/
+lint-report*.html
+lint-results*.xml
+
+# ---------- Firmas (nunca subir claves) ----------
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# ---------- Kotlin ----------
+.kotlin/
+*.kotlin_module
+
+# ---------- Python (pc/receiver.py) ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pcdrop_pin
+
+# ---------- Sistema operativo ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ---------- Varios ----------
+*.log
+*.tmp
+*.part
